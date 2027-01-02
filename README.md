@@ -1,22 +1,22 @@
-# Hey, I'm fajarirawan59 👋
+# Hey, I'm Fajar Irawan 👋
 
-I build things for the web and write about what breaks — still learning in public. Based in Cikarang.
+I build things for the web and write about what breaks — still learning in public. Based in Cikarang, Indonesia.
 
 <table>
   <tr>
     <td width="55%" valign="top">
       <ul>
         <li>📝 I keep notes about developer tooling and automation scripts</li>
-        <li>💬 Ask me about PyTorch</li>
+        <li>💬 Ask me about Rust</li>
         <li>👯 Open to collaborating on open-source projects</li>
         <li>📚 Currently reading whatever the docs link to</li>
         <li>🧪 I prefer boring solutions that work</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/PyTorch-fb7185?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-        <img src="https://img.shields.io/badge/Lightning-fb7185?style=for-the-badge&logoColor=white" alt="Lightning" />
-        <img src="https://img.shields.io/badge/timm-fb7185?style=for-the-badge&logoColor=white" alt="timm" />
-        <img src="https://img.shields.io/badge/Weights%20&%20Biases-fb7185?style=for-the-badge&logoColor=white" alt="Weights &amp; Biases" />
+        <img src="https://img.shields.io/badge/Rust-784dcf?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/PostgreSQL-784dcf?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+        <img src="https://img.shields.io/badge/Actix%20Web-784dcf?style=for-the-badge&logoColor=white" alt="Actix Web" />
+        <img src="https://img.shields.io/badge/Diesel-784dcf?style=for-the-badge&logoColor=white" alt="Diesel" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -28,15 +28,15 @@ I build things for the web and write about what breaks — still learning in pub
 
 **Currently**
 
-- 🛠️ rebuilding a tool nobody asked for
-- 📚 reading source instead of docs
-- ☕ too many tabs, one window
+- 🐛 chasing a bug that only shows up on Fridays
+- 📉 shaving 20ms off a query
+- 📮 answering the easy issues first
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/fajarirawan59?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/fajarirawan59"><img src="https://img.shields.io/badge/GitHub-@fajarirawan59-fb7185?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/fajarirawan59"><img src="https://img.shields.io/badge/GitHub-@fajarirawan59-784dcf?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Say hi on a bad day; code is the easy part.</sub>
+<sub>Thanks for checking in — always happy to pair on something concrete.</sub>
